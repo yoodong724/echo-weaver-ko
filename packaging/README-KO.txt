@@ -1,5 +1,5 @@
-Echo Weaver 비공식 한국어 패치 1.0.12.0
-PC 게임패스(Xbox 앱)판 1.0.12.0 · Windows x64
+Echo Weaver 비공식 한국어 패치 1.1.0.0
+PC 게임패스(Xbox 앱)판 1.1.0.0 · Windows x64
 
 1. 게임을 종료하고 기존 KoreanPatch 폴더가 있으면 제거하세요.
 2. Echo Weaver_Data가 있는 게임 폴더에 ZIP을 풀고 KoreanPatch\install.cmd를 실행하세요.

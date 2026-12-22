@@ -1,0 +1,23 @@
+﻿{
+  "edits": [
+    {
+      "offset": 1722686,
+      "before": "e5652c679e8a",
+      "after": "5cd56dadb4c5"
+    }
+  ],
+  "method": "System.Void LanguageUISelect::.cctor()",
+  "il_offset": "0x005c",
+  "original_label": "日本語",
+  "patched_label": "한국어",
+  "slot_enum_value": 6,
+  "purpose": "언어 선택 메뉴의 일본어 슬롯 표시명을 한국어로 변경 (슬롯·저장 언어 유지)",
+  "format": "echo-weaver-ko/byte-patch-v1",
+  "id": "korean-language-label-1.1.0.0-v1",
+  "path": "Echo Weaver_Data/Managed/space-game.dll",
+  "original_sha256": "534a045e9cfde792e771bd72b05a5186d7fa33d20f764e8ce2cee395f3d0558c",
+  "patched_sha256": "9c2a6812e1e40771789ef2e11101b1c513a431b6bef550b222d3b5ae8be93dbf",
+  "assembly_mvid": "6f38be62-9bf4-4b9a-bfdd-03a9698e716c",
+  "strong_name_signed": false,
+  "game_version": "1.1.0.0"
+}
